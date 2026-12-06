@@ -1,7 +1,5 @@
 <img align="right" width="150" alt="A red-brown dog in a pack harness" src="https://github.com/smk762/smk762/assets/35845239/d368c4f4-ce6c-49b0-ac26-7e122af592d8">
 
-# dragonhound
-
 **Python backend, ML tooling and DevOps/QA. Remote, Australia.**
 
 I build APIs, CI/CD and developer tooling. I spent 2018–2026 at Komodo Platform, going from support to Chief Quality Officer, after a decade in public-sector geospatial. I now publish open-source tools as [Dragonhound Labs](https://dragonhound.dev/).
